@@ -1,0 +1,183 @@
+
+.navbar-brand
+    {
+        position: relative;
+    }
+    .navbar-brand .brand-main
+     {
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    
+    }
+
+.navbar-brand .brand-sub 
+{
+    font-size: 18px;
+    font-weight: 600;
+    color: #f5c76d;
+    position: absolute;
+    top: -5px;
+    right: 2px;
+}
+.navbar-nav
+{
+    margin-left: 85px;
+    font-size: 26px;
+}
+.carousel-indicators [data-bs-target]
+ {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 4px;
+    border: none;
+}
+
+.carousel-indicators .active 
+{
+    opacity: 1;
+    transform: scale(1.2);
+}
+.card-body
+{
+    position: relative;
+
+}
+.spinner
+{
+    position: absolute;
+    top: 20px;
+    right: 35px;
+}
+.calltoaction
+{
+   
+    position: relative;
+    padding-top: 10px;
+}
+.bs1
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.bs2
+{
+    position: absolute;
+    top: -80px;
+    left: 45%;
+   
+}
+.bs3
+{
+    position: absolute;
+    top: -60px;
+    right: 0;
+}
+.bs4
+{
+    position: absolute;
+    bottom: 20px;
+    left: 0px;
+}
+.bs5
+{
+    position: absolute;
+    bottom: 10px;
+    right: 0;
+}
+.mybtn 
+{
+    font-size: 24px;
+}
+.mybtn22 , .fs22
+{
+    font-size: 22px;
+}
+.fs26
+{
+    font-size: 26px;
+}
+.fs20 
+{
+    font-size: 20px;
+}
+.fs18 
+{
+    font-size: 18px;
+}
+.pos
+{
+   font-size: 15px;
+    position: absolute; 
+    right:0;
+     top: 50px; 
+}
+.lotterytext
+{
+    font-size: 26px;
+}
+@media (max-width: 575.98px) {
+
+    .navbar-nav {
+        margin-left: 0;
+        text-align: center;
+        
+    }
+.mybtn 
+{
+    font-size: 20px;
+}
+   .mybtn22 , .fs22
+{
+    font-size: 18px;
+}
+
+    img {
+        max-width: 100%;
+        height: auto;
+       
+    }
+
+    .spinner {
+        position: static;
+    }
+    .fs26 , .lotterytext
+{
+    font-size: 22px;
+}
+.fs20 
+{
+    font-size: 18px;
+}
+.fs18 
+{
+    font-size: 16px;
+}
+.card 
+{
+    margin-bottom: 20px;
+}
+.mycustombtn
+{
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.bs2 
+{
+     left: 40%;
+}
+.bs3 
+{
+    top: 0;
+}
+.mbottom 
+{
+margin-bottom: 40px;
+}
+ .ptop
+{
+    padding-top: 30px;
+} 
+}
